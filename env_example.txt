@@ -1,0 +1,9 @@
+# Google Places API Key (Opción 1 - Recomendada)
+# Obtener en: https://console.cloud.google.com/google/maps-apis/
+GOOGLE_MAPS_API_KEY=tu_api_key_aqui
+
+# Outscraper API Key (Opción 2 - Alternativa)
+# Obtener en: https://outscraper.com/
+OUTSCRAPER_API_KEY=tu_api_key_aqui
+
+
